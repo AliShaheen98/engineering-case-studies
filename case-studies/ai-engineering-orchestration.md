@@ -56,6 +56,12 @@ flowchart LR
 | Project isolation | Work on one project stays separate from another |
 | Providers | Claude Code and Codex CLI integration |
 
+## Current Implementation and Validation
+
+The current workflow is human-directed: I define the task, assign it to the appropriate specialized agent, control handovers, and review the results before the next stage. I use explicit approvals rather than unsupervised execution.
+
+The broader orchestration system is still being developed and validated. The design includes provider adapters, project isolation, context boundaries, and execution monitoring; these are engineering targets, not a claim of fully validated or autonomous production functionality.
+
 ## What Is and Is Not Claimed
 
 - The project is under active development. The table above describes its engineering focus and should not be read as a list of finished features.
