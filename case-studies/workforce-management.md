@@ -43,12 +43,12 @@ I worked directly with the client to turn day-to-day operational practice into e
 
 ## Engineering Decisions
 
-**Migrating from Firebase to a custom Node.js backend.** The first implementation was Firebase-based and was later moved to a custom Node.js backend. The core migration scope took approximately five days.
+**Migrating from Firebase to a custom Node.js backend.** The first implementation was Firebase-based. When the project encountered Firebase service limits, I migrated the core backend scope to a custom Node.js implementation in approximately five days. This was a project-specific decision, not a general limitation of Firebase's ability to support complex business rules.
 
 | Consideration | Firebase-based version | Custom backend |
 |---|---|---|
 | Speed to a first version | Strong | Slower |
-| Complex, connected business rules | Harder to centralize | Held in one service layer |
+| Project-specific service limits | Limits encountered in this project | Greater control over backend capacity and configuration |
 | Operational responsibility | Mostly managed | Owned by the project |
 
 ## Security and Quality Considerations
