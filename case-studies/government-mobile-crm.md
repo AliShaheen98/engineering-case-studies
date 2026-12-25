@@ -26,6 +26,10 @@ An existing enterprise mobile CRM for the government sector. I joined after the 
 2. **Diagnose the cause.** Separate mobile issues from integration issues.
 3. **Fix and support.** Resolve problems while continuing to handle change requests.
 
+## Delivery Contribution
+
+I took ownership of mobile defects and change requests that required additional engineering attention. As I became familiar with the enterprise platform and integration requirements, I was able to resolve issues more quickly and support more predictable mobile delivery. No independently measured delivery improvement is claimed.
+
 ## Engineering Lessons
 
 - Joining an existing system rewards patience. Early rewrites tend to reintroduce solved problems.
