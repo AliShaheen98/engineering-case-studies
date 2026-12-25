@@ -21,11 +21,11 @@ An enterprise telecommunications product in which the mobile application depende
 - Working with technical leadership
 - Technical problem-solving, integration, and delivery
 
-The enterprise customer relationship was not managed by me on this project.
+I coordinated through the company's technical leadership, which owned the customer relationship. My responsibility was mobile engineering execution, technical decisions, and alignment with the other engineering teams.
 
 ## Implementation and Delivery
 
-My work combined writing code with keeping the mobile team moving: resolving technical blockers, aligning with other teams on integration, and supporting delivery.
+My work combined hands-on development with team coordination: assigning and reviewing mobile work, resolving technical blockers, aligning with other teams on integration, and supporting delivery. I continued contributing code while leading the mobile engineering effort.
 
 ## Engineering Lessons
 
